@@ -48,7 +48,7 @@ require (
 	github.com/linkedin/goavro/v2 v2.14.1
 	github.com/nats-io/nats-server/v2 v2.12.2
 	github.com/nats-io/nats.go v1.47.0
-	github.com/proullon/ramsql v0.1.4
+	github.com/proullon/ramsql v0.1.5
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go v0.40.0
 	github.com/tetratelabs/wazero v1.10.1
